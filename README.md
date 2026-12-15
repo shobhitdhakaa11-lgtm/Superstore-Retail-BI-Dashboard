@@ -3,7 +3,7 @@
 This project is an interactive sales and profit analysis dashboard built in Microsoft Excel using the Superstore retail dataset. I created this workbook to practice raw data cleaning, lookup formulas, pivot tables, and dynamic dashboard design.
 
 ## Dashboard Preview
-![Interactive Dashboard](dashboard_preview.png)
+[Interactive Dashboard](Dashboard_Preview.png)
 
 ## What is inside the workbook
 
